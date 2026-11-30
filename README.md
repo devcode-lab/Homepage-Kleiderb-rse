@@ -38,7 +38,9 @@ Neue Fotos: als WebP in zwei Grössen ablegen (`name-800.webp`, `name-1600.webp`
 
 ## Veröffentlichung (GitHub Pages)
 
-Der Workflow `.github/workflows/pages.yml` veröffentlicht die Seite bei jedem Push automatisch.
-Einmalig nötig: GitHub → Repository → **Settings → Pages → Source: «GitHub Actions»**.
+Die Seite wird über GitHub Pages direkt aus dem Branch veröffentlicht
+(Settings → Pages → «Deploy from a branch»). Jeder Push ist nach ca. 1 Minute online:
+https://devcode-lab.github.io/Homepage-Kleiderb-rse/
+
 Eigene Domain (z. B. www.boerse-bellach.ch): unter Settings → Pages → Custom domain eintragen
-und beim Domain-Anbieter einen CNAME-Eintrag `www` → `<benutzername>.github.io` setzen.
+und beim Domain-Anbieter einen CNAME-Eintrag `www` → `devcode-lab.github.io` setzen.
