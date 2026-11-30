@@ -35,3 +35,10 @@ Danach http://localhost:8000 im Browser öffnen.
 | Impressum | `index.html`, Abschnitt `id="impressum"` – Inhaber/in noch ergänzen |
 
 Neue Fotos: als WebP in zwei Grössen ablegen (`name-800.webp`, `name-1600.webp`).
+
+## Veröffentlichung (GitHub Pages)
+
+Der Workflow `.github/workflows/pages.yml` veröffentlicht die Seite bei jedem Push automatisch.
+Einmalig nötig: GitHub → Repository → **Settings → Pages → Source: «GitHub Actions»**.
+Eigene Domain (z. B. www.boerse-bellach.ch): unter Settings → Pages → Custom domain eintragen
+und beim Domain-Anbieter einen CNAME-Eintrag `www` → `<benutzername>.github.io` setzen.
